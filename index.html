@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <style>
+    body {
+      background-color: #000;
+      color: #fff;
+      font-family: 'Courier New', monospace;
+      padding: 2rem;
+      margin: 0;
+    }
+
+    a {
+      color: #00ffff;
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: auto;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Your Name</h1>
+    <p>Welcome to my minimalist website.</p>
+
+    <h2>About</h2>
+    <p>I am a [your profession], interested in [topics].</p>
+
+    <h2>Projects</h2>
+    <ul>
+      <li><a href="#">Project 1</a></li>
+      <li><a href="#">Project 2</a></li>
+    </ul>
+
+    <h2>Blog</h2>
+    <ul>
+      <li><a href="#">Post Title</a></li>
+    </ul>
+
+    <h2>Contact</h2>
+    <p>Email: you@example.com</p>
+  </div>
+
+  <script>
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "1") window.scrollTo(0, 0);       // Home
+      if (e.key === "2") document.querySelector('h2:nth-of-type(1)').scrollIntoView();
+      if (e.key === "3") document.querySelector('h2:nth-of-type(2)').scrollIntoView();
+      if (e.key === "4") document.querySelector('h2:nth-of-type(3)').scrollIntoView();
+    });
+  </script>
+</body>
+</html>
